@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="876" height="708" viewBox="0 0 876 708">
+<rect width="876" height="708" rx="10" fill="#1e2127"/>
+<circle cx="22" cy="20" r="6" fill="#ff5f57"/><circle cx="42" cy="20" r="6" fill="#febc2e"/><circle cx="62" cy="20" r="6" fill="#28c840"/>
+<text x="438.0" y="25" fill="#9aa4b2" font-family="Arial, sans-serif" font-size="13" text-anchor="middle">morning_check --demo --all</text>
+<g font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14" fill="#d7dde5" style="white-space:pre" xml:space="preserve">
+<text x="18" y="58" style="white-space:pre"><tspan fill="#7f8a99">$</tspan> python -m morning_check --demo --all</text>
+<text x="18" y="77" style="white-space:pre"></text>
+<text x="18" y="96" style="white-space:pre">                           Morning check – summary                           </text>
+<text x="18" y="115" style="white-space:pre">┏━━━━━━━━━━━┳━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━┓</text>
+<text x="18" y="134" style="white-space:pre">┃ Tenant    ┃ High ┃ Medium ┃ Check errors ┃ Endpoints online ┃ Open alerts ┃</text>
+<text x="18" y="153" style="white-space:pre">┡━━━━━━━━━━━╇━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━┩</text>
+<text x="18" y="172" style="white-space:pre">│ acme-corp │    3 │      0 │            0 │                4 │          53 │</text>
+<text x="18" y="191" style="white-space:pre">│ globex    │    0 │      1 │            0 │                2 │           3 │</text>
+<text x="18" y="210" style="white-space:pre">└───────────┴──────┴────────┴──────────────┴──────────────────┴─────────────┘</text>
+<text x="18" y="229" style="white-space:pre"></text>
+<text x="18" y="248" style="white-space:pre">acme-corp</text>
+<text x="18" y="267" style="white-space:pre">┏━━━━━━━━━━┳━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓</text>
+<text x="18" y="286" style="white-space:pre">┃ Severity ┃ Check         ┃ Subject                ┃ Detail                                       ┃</text>
+<text x="18" y="305" style="white-space:pre">┡━━━━━━━━━━╇━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┩</text>
+<text x="18" y="324" style="white-space:pre">│ <tspan fill="#ff6b6b" font-weight="bold">high</tspan>     │ Data sources  │ fortinet_fortigate.log │ Last event 19.5h ago (threshold 6h)          │</text>
+<text x="18" y="343" style="white-space:pre">│ <tspan fill="#ff6b6b" font-weight="bold">high</tspan>     │ Blind hosts   │ acme-mbp-dana          │ Agent online (darwin), but no process events │</text>
+<text x="18" y="362" style="white-space:pre">│          │               │                        │ in 24h. Check Elastic Defend on this host.   │</text>
+<text x="18" y="381" style="white-space:pre">│ <tspan fill="#ff6b6b" font-weight="bold">high</tspan>     │ Defend policy │ acme-mbp-dana          │ Endpoint policy status is &#x27;failure&#x27;          │</text>
+<text x="18" y="400" style="white-space:pre">└──────────┴───────────────┴────────────────────────┴──────────────────────────────────────────────┘</text>
+<text x="18" y="419" style="white-space:pre">  Top open alerts:</text>
+<text x="18" y="438" style="white-space:pre">    37 × Multiple Failed Logons (low)</text>
+<text x="18" y="457" style="white-space:pre">    14 × Entra ID Sign-in from Atypical Location (medium)</text>
+<text x="18" y="476" style="white-space:pre">    2 × Suspicious PowerShell Encoded Command (high)</text>
+<text x="18" y="495" style="white-space:pre"></text>
+<text x="18" y="514" style="white-space:pre">globex</text>
+<text x="18" y="533" style="white-space:pre">┏━━━━━━━━━━┳━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓</text>
+<text x="18" y="552" style="white-space:pre">┃ Severity ┃ Check         ┃ Subject       ┃ Detail                              ┃</text>
+<text x="18" y="571" style="white-space:pre">┡━━━━━━━━━━╇━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┩</text>
+<text x="18" y="590" style="white-space:pre">│ <tspan fill="#f5c451" font-weight="bold">medium</tspan>   │ Defend policy │ GLX-LAPTOP-17 │ Endpoint policy status is &#x27;warning&#x27; │</text>
+<text x="18" y="609" style="white-space:pre">└──────────┴───────────────┴───────────────┴─────────────────────────────────────┘</text>
+<text x="18" y="628" style="white-space:pre">  Top open alerts:</text>
+<text x="18" y="647" style="white-space:pre">    3 × Microsoft 365 Mass Download (medium)</text>
+<text x="18" y="666" style="white-space:pre"></text>
+<text x="18" y="685" style="white-space:pre">Report saved to reports/morning-check-2026-12-15-0700.md</text>
+</g></svg>

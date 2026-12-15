@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="400" viewBox="0 0 1000 400" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="1000" height="400" fill="#ffffff"/>
+<text x="24" y="38" font-size="20" font-weight="bold" fill="#1b2230">How elastic-morning-check works</text>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0e6577"/></marker></defs>
+<g font-size="13" fill="#1b2230">
+<rect x="24" y="120" width="170" height="74" rx="8" fill="#f4f8fa" stroke="#9fb3c2" stroke-width="1.5"/>
+<text x="38" y="145" font-weight="bold">config.yaml</text><text x="38" y="164">Tenants and thresholds</text><text x="38" y="182" fill="#4a5363" font-size="12">API keys from env vars</text>
+<rect x="24" y="210" width="170" height="58" rx="8" fill="#e7f3f5" stroke="#0e6577" stroke-width="1.5"/>
+<text x="38" y="235" font-weight="bold">Choose tenants</text><text x="38" y="254">Menu, --org or --all</text>
+<rect x="250" y="110" width="200" height="78" rx="8" fill="#f4f8fa" stroke="#9fb3c2" stroke-width="1.5"/>
+<text x="264" y="135" font-weight="bold">Elasticsearch</text><text x="264" y="154">ES|QL queries</text><text x="264" y="172" fill="#4a5363" font-size="12">logs-*, endpoint policy, alerts</text>
+<rect x="250" y="204" width="200" height="78" rx="8" fill="#f4f8fa" stroke="#9fb3c2" stroke-width="1.5"/>
+<text x="264" y="229" font-weight="bold">Kibana Fleet API</text><text x="264" y="248">Online agents, policies</text><text x="264" y="266" fill="#4a5363" font-size="12">GET requests only</text>
+<text x="350" y="306" fill="#4a5363" font-size="12" text-anchor="middle">read-only, per tenant</text>
+<g fill="#e7f3f5" stroke="#0e6577" stroke-width="1.5">
+<rect x="506" y="64" width="220" height="58" rx="8"/><rect x="506" y="136" width="220" height="58" rx="8"/><rect x="506" y="208" width="220" height="58" rx="8"/><rect x="506" y="280" width="220" height="58" rx="8"/>
+</g>
+<text x="520" y="88" font-weight="bold">1 · Data sources</text><text x="520" y="108">Datasets that stopped sending</text>
+<text x="520" y="160" font-weight="bold">2 · Blind hosts</text><text x="520" y="180">Agent online, no process events</text>
+<text x="520" y="232" font-weight="bold">3 · Defend policy</text><text x="520" y="252">Failed or warning policy</text>
+<text x="520" y="304" font-weight="bold">4 · Open alerts</text><text x="520" y="324">Noisiest rules, last 24h</text>
+<g fill="#ffffff" stroke="#7a8796" stroke-width="1.5">
+<rect x="782" y="100" width="196" height="58" rx="8"/><rect x="782" y="172" width="196" height="58" rx="8"/><rect x="782" y="244" width="196" height="58" rx="8"/>
+</g>
+<text x="796" y="124" font-weight="bold">Terminal</text><text x="796" y="144">Summary per tenant</text>
+<text x="796" y="196" font-weight="bold">Markdown report</text><text x="796" y="216">reports/*.md</text>
+<text x="796" y="268" font-weight="bold">Exit code</text><text x="796" y="288">0 clear · 1 findings · 2 errors</text>
+</g>
+<g stroke="#0e6577" stroke-width="2" fill="none" marker-end="url(#a)">
+<path d="M196 196 H246"/><path d="M452 196 H502"/><path d="M728 201 H778"/>
+</g>
+</svg>
