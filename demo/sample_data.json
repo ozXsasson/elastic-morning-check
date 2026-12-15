@@ -1,0 +1,58 @@
+{
+  "acme-corp": {
+    "data_sources": {
+      "logs-*": [
+        {"dataset": "endpoint.events.process", "events": 482113, "hours_ago": 0.1},
+        {"dataset": "azure.signinlogs", "events": 15230, "hours_ago": 0.4},
+        {"dataset": "fortinet_fortigate.log", "events": 98211, "hours_ago": 19.5},
+        {"dataset": "system.security", "events": 66540, "hours_ago": 0.2}
+      ]
+    },
+    "agents": [
+      {"host": "ACME-DC01", "os": "windows"},
+      {"host": "ACME-FS02", "os": "windows"},
+      {"host": "acme-mbp-dana", "os": "darwin"},
+      {"host": "acme-web-01", "os": "linux"}
+    ],
+    "process_events": {
+      "acme-dc01": 120334,
+      "acme-fs02": 40211,
+      "acme-web-01": 8820
+    },
+    "policy_status": {
+      "ACME-DC01": "success",
+      "ACME-FS02": "success",
+      "acme-mbp-dana": "failure",
+      "acme-web-01": "success"
+    },
+    "alerts": [
+      {"rule": "Entra ID Sign-in from Atypical Location", "severity": "medium", "count": 14},
+      {"rule": "Suspicious PowerShell Encoded Command", "severity": "high", "count": 2},
+      {"rule": "Multiple Failed Logons", "severity": "low", "count": 37}
+    ]
+  },
+  "globex": {
+    "data_sources": {
+      "logs-*": [
+        {"dataset": "endpoint.events.process", "events": 211004, "hours_ago": 0.2},
+        {"dataset": "o365.audit", "events": 30117, "hours_ago": 0.7},
+        {"dataset": "system.security", "events": 21877, "hours_ago": 0.3}
+      ]
+    },
+    "agents": [
+      {"host": "GLX-LAPTOP-17", "os": "windows"},
+      {"host": "GLX-SQL01.globex.local", "os": "windows"}
+    ],
+    "process_events": {
+      "glx-laptop-17": 30521,
+      "glx-sql01": 51244
+    },
+    "policy_status": {
+      "GLX-LAPTOP-17": "warning",
+      "GLX-SQL01": "success"
+    },
+    "alerts": [
+      {"rule": "Microsoft 365 Mass Download", "severity": "medium", "count": 3}
+    ]
+  }
+}
