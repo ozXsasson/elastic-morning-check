@@ -1,0 +1,25 @@
+# Copy this file to config.yaml and fill in your own tenants.
+# config.yaml is in .gitignore, so it is never committed.
+# API keys are NOT written here: each tenant names an environment variable that holds its key.
+
+alert_window_hours: 24      # how far back to count open alerts
+report_dir: reports         # where Markdown reports are saved
+
+defaults:                   # applied to every tenant unless the tenant overrides them
+  data_sources: ["logs-*"]  # index patterns to check for fresh data
+  stale_after_hours: 6      # a dataset with no events for this long is flagged
+  blind_after_hours: 24     # an online agent with no process events for this long is flagged
+  verify_tls: true
+
+orgs:
+  - name: tenant-a
+    elasticsearch_url: https://tenant-a.es.eu-west-1.aws.elastic.cloud
+    kibana_url: https://tenant-a.kb.eu-west-1.aws.elastic.cloud
+    api_key_env: TENANT_A_API_KEY
+
+  - name: tenant-b
+    elasticsearch_url: https://tenant-b.es.westeurope.azure.elastic-cloud.com
+    kibana_url: https://tenant-b.kb.westeurope.azure.elastic-cloud.com
+    api_key_env: TENANT_B_API_KEY
+    stale_after_hours: 12   # this tenant's firewall logs arrive in batches
+    data_sources: ["logs-*", "filebeat-*"]

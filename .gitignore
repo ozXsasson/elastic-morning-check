@@ -1,0 +1,9 @@
+# Your real tenants and secrets never go to Git
+config.yaml
+.env
+reports/
+
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
